@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chiranjith - Developer Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background-color: rgb(13, 51, 53);
+            color: aliceblue;
+            font-family: "Poppins", sans-serif;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            height: 100px;
+            background-color: rgb(16, 100, 105);
+
+        }
+
+        nav ul {
+            display: flex;
+            justify-content: center;
+
+
+        }
+
+        nav ul li {
+            list-style: none;
+            margin: 0 23px;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: white;
+        }
+
+        nav ul li a:hover {
+            color: rgb(74, 216, 74);
+            font-size: 1.4rem;
+            transition: 2s;
+        }
+
+        main hr {
+            border: 1.5px solid aquamarine;
+            margin: 50px 84px;
+        }
+
+        .left {
+            font-size: 2rem;
+        }
+
+        .firstSection {
+            display: flex;
+            justify-content: space-around;
+            margin: 110px 0;
+            align-items: center;
+        }
+
+        .firstSection>div {
+            width: 30%;
+
+        }
+
+        .leftSection {
+            font-size: 3rem;
+
+
+        }
+
+       
+            .leftSection .btn {
+                padding: 10px;
+                border: 2px solid rgb(30, 129, 133);
+                background-color: rgb(4, 53, 55);
+                color: white;
+                border-radius: 5px;
+                font-size: 20px;
+                cursor: pointer;
+            }
+
+            .leftSection .btn:hover {
+                padding: 10px;
+                border-radius: 5px;
+                color: black;
+                background-color: aquamarine;
+                font-family: "Poppins", sans-serif;
+                font-weight: bold;
+                transition: .5s;
+            }
+
+            .leftSection>div {
+                font-size: 2.5rem;
+
+            }
+
+            .rightSection img {
+                width: 100%;
+            }
+
+            .Blue {
+                color: rgb(48, 48, 245);
+                font-weight: bolder;
+            }
+
+            /* .highlight {
+            color: rgb(140, 233, 48);
+            font-weight: bold;
+        } */
+            #element {
+                color: rgb(51, 198, 107);
+            }
+
+            .secondSection {
+                max-width: 80vw;
+                margin: auto;
+            }
+
+            .secondSection .box {
+                border: 1.5px solid rgb(51, 198, 107);
+                margin: 60px 0;
+                background: rgb(47, 201, 180);
+                height: 2px;
+                width: 80vw;
+                display: flex;
+                margin: 60px 0;
+                margin-bottom: 500px;
+            }
+
+            .secondSection .vertical {
+                height: 93px;
+                width: 1px;
+                background-color: rgb(47, 201, 180);
+                margin: 0 120px;
+            }
+
+            .work-title {
+                font: 100;
+                color: cadetblue;
+            }
+
+            .img-top {
+                width: 30px;
+                position: relative;
+                top: -40px;
+                left: -10px;
+            }
+
+            .vertical-title {
+                position: relative;
+                top: 75px;
+                width: 150px;
+            }
+
+            .vertical-desc {
+                margin-top: 80px;
+                width: 150px;
+                color: cadetblue;
+                font-size: small;
+                margin-bottom: 100px;
+            }
+
+            footer {
+                background-color: rgb(46, 154, 157);
+                height: 300px;
+            }
+
+            .footer {
+                display: flex;
+                padding: 23px 200px;
+                justify-content: space-evenly;
+
+
+            }
+
+            .footer ul {
+                list-style: none;
+
+            }
+
+            .footer ul li a {
+                text-decoration: none;
+                color: white;
+
+            }
+
+            .footer>div {
+                width: 223px;
+
+            }
+
+            footer .footer-text-center a {
+                text-decoration: none;
+                color: rgb(102, 95, 95);
+            }
+
+            footer .footer-text-center {
+                text-align: center;
+                margin: 50px;
+                color: rgb(102, 95, 95);
+            }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <nav>
+            <div class="left">Chiranjith's Portfolio</div>
+            <div class="right">
+                <ul>
+                    <li><a href="">Home</a></li>
+                    <li><a href="">About Myself</a></li>
+                    <li><a href="">Service</a></li>
+                    <li><a href="">Projects</a></li>
+                    <li><a href="">contact Me</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <section class="firstSection">
+            <div class="leftSection ">
+                Hi, My name is <span class="Blue"> Chiranjith.</span>
+                <div>I am a passionate</div>
+                <span id="element"></span>
+                <div class="buttons">
+                    <button class="btn">Download Resume</button>
+                    <button class="btn">Visit GitHub</button>
+                </div>
+            </div>
+            <div class="rightSection">
+                <img src="developer.png" alt="">
+            </div>
+        </section>
+        <hr>
+        <section class="secondSection">
+        
+            
+                <p class="work-title">What I have done before</p>
+                <h1>Work Experience</h1>
+
+                <div class="box">
+                    <div class="vertical">
+                        <img class="img-top" src="./pngwing.com (1).png" alt="">
+                        <div class="vertical-title">
+                            HTML Developer (2020-2022)
+                        </div>
+                        <div class="vertical-desc">
+                            I am working as s HTML Developer since 2020. I also work with big projects that gives me so
+                            much
+                            experience. I am now a better developer than ever.
+                        </div>
+                    </div>
+                    <div class="vertical">
+                        <img class="img-top" src="./pngwing.com (3).png" alt="">
+                        <div class="vertical-title">
+                            Node.js Developer (2022-2023)
+                        </div>
+                        <div class="vertical-desc">
+                            I am working as s HTML Developer since 2020. I also work with big projects that gives me so
+                            much
+                            experience. I am now a better developer than ever.
+                        </div>
+                    </div>
+                    <div class="vertical">
+                        <img class="img-top" src="./pngwing.com (1).png" alt="">
+                        <div class="vertical-title">
+                            Java Developer (2020-2022)
+                        </div>
+                        <div class="vertical-desc">
+                            I am working as s HTML Developer since 2020. I also work with big projects that gives me so
+                            much
+                            experience. I am now a better developer than ever.
+                        </div>
+                    </div>
+                    <div class="vertical">
+                        <img class="img-top" src="./pngwing.com (4).png" alt="">
+                        <div class="vertical-title">
+                            Python Developer (2020-2022)
+                        </div>
+                        <div class="vertical-desc">
+                            I am working as s HTML Developer since 2020. I also work with big projects that gives me so
+                            much
+                            experience. I am now a better developer than ever.
+                        </div>
+                    </div>
+                    <div class="vertical">
+                        <img class="img-top" src="./pngwing.com (2).png" alt="">
+                        <div class="vertical-title">
+                            CSS Developer (2020-2022)
+                        </div>
+                        <div class="vertical-desc">
+                            I am working as s HTML Developer since 2020. I also work with big projects that gives me so
+                            much
+                            experience. I am now a better developer than ever.
+                        </div>
+                    </div>
+
+                </div>
+
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer">
+            <div class="footer-first">
+                <h3>Chiranjith's Developer Portfolio</h3>
+            </div>
+            <div class="footer-second ">
+                <ul class="">
+                    <li><a href="">FACEBOOK</a></li>
+                    <li><a href="">YOUTUBE</a></li>
+                    <li><a href="">INSTAGRAM</a></li>
+                    <li><a href="">TWITER</a></li>
+                </ul>
+            </div>
+            <div class="footer-third">
+                <ul class="">
+                    <li><a href="">GITHUB</a></li>
+                    <li><a href="">DISCORD</a></li>
+                    <li><a href="">INSTAGRAM</a></li>
+                    <li><a href="">TWITER</a></li>
+                </ul>
+            </div>
+            <div class="footer-fourth">
+                <ul class="">
+                    <li><a href="">FACEBOOK</a></li>
+                    <li><a href="">YOUTUBE</a></li>
+                    <li><a href="">INSTAGRAM</a></li>
+                    <li><a href="">TWITER</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-text-center">
+            <a href="">www.chiranjith'sporfolio.com </a> | All Rights Reserved
+        </div>
+    </footer>
+    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+    <!-- Setup and start animation! -->
+    <script>
+        var typed = new Typed('#element', {
+            strings: ['Web Developer', 'Web Designer'],
+            typeSpeed: 50,
+        });
+    </script>
+</body>
+
+</html>
